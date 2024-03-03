@@ -7,5 +7,7 @@ Github.
 
 [Git Hub connection problem](https://www.youtube.com/watch?v=uRNIc5AILlI&pp=ygUhYXV0aGVudGlmaWNhdGlvbiBlcnJvciBpbiBnaXQgaHVi)
 
+[Generating SSH Key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+
 
 
